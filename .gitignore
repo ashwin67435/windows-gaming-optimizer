@@ -1,0 +1,6 @@
+# Publish only the reusable script; logs, backups and one-off scripts stay local
+*
+!.gitignore
+!README.md
+!Optimize-GamingPC.ps1
+!Run-Optimize.cmd
